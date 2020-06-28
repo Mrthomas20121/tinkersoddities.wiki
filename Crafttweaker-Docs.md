@@ -41,3 +41,9 @@ set the material fluid
 ```zs
 builder.setFluid(String material, ILiquidStack stack);
 ```
+
+## build
+apply the changes.
+```zs
+builder.build();
+```
