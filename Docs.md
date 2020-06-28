@@ -3,41 +3,23 @@
 ## builder
 return a material builder.
 ```zs
-var builder = mods.tinkersoddities.getMaterial(string material);
-```
+var mat = mods.tinkersoddities.getMaterial(string material);
 
-## addRepairItem
-```zs
-builder.addRepairItem(string material, IItemstack stack, int amount);
-```
-the amount is how much items is the IItemStack. (e.g : 4 for wood log)
+// the amount is how much items is the IItemStack. (e.g : 4 for wood log)
+mat.addRepairItem(string material, IItemstack stack, int amount);
 
-## setRepresentativeItem
-this method set the material representative item. it does not make the representative item a repair material
-```zs
-builder.setRepresentativeItem(string material, IOreDictEntry oredict);
-builder.setRepresentativeItem(string material, IItemStack stack);
-```
+// this method set the material representative item. it does not make the representative item a repair material
+mat.setRepresentativeItem(string material, IOreDictEntry oredict);
+mat.setRepresentativeItem(string material, IItemStack stack);
 
-## setCraftable
-Make a material craftable or not.
-```zs
-builder.setCraftable(string material, boolean craftable);
-```
-## setCastable
-Make a material Castable or not.
-```zs
-builder.setCastable(string material, boolean craftable);
-```
+// make it craftable or not
+mat.setCraftable(string material, boolean craftable);
+// make it castable or not
+mat.setCastable(string material, boolean castable);
 
-## setFluid
-set the material fluid
-```zs
-builder.setFluid(String material, ILiquidStack stack);
-```
+// set the material fluid
+mat.setFluid(String material, ILiquidStack stack);
 
-## build
-apply the changes.
-```zs
-builder.build();
+// save the change
+mat.build();
 ```
