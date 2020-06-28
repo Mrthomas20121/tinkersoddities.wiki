@@ -30,12 +30,6 @@ Make a material Castable or not.
 builder.setCastable(string material, boolean craftable);
 ```
 
-## getFluid
-get a material fluid. return a IliquidStack
-```zs
-builder.getFluid(string material);
-```
-
 ## setFluid
 set the material fluid
 ```zs
