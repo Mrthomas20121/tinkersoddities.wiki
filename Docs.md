@@ -1,9 +1,10 @@
 # Crafttweaker methods
 
-## builder
-return a material builder.
+## Zenscript methods
 ```zs
-var mat = mods.tinkersoddities.getMaterial(string material);
+import mods.tinkersoddities;
+
+var mat = tinkersoddities.getMaterial(string material);
 
 // the amount is how much items is the IItemStack. (e.g : 4 for wood log)
 mat.addRepairItem(string material, IItemstack stack, int amount);
