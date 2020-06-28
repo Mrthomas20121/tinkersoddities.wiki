@@ -14,7 +14,7 @@ the amount is how much items is the IItemStack. (e.g : 4 for wood log)
 
 ## setRepresentativeItem
 this method set the material representative item. it does not make the representative item a repair material
-```
+```zs
 builder.setRepresentativeItem(string material, IOreDictEntry oredict);
 builder.setRepresentativeItem(string material, IItemStack stack);
 ```
