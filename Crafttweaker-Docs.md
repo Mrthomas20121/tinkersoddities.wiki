@@ -24,6 +24,11 @@ Make a material craftable or not.
 ```zs
 builder.setCraftable(string material, boolean craftable);
 ```
+## setCastable
+Make a material Castable or not.
+```zs
+builder.setCastable(string material, boolean craftable);
+```
 
 ## getFluid
 get a material fluid. return a IliquidStack
