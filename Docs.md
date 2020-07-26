@@ -14,9 +14,9 @@ mat.setRepresentativeItem(string material, IOreDictEntry oredict);
 mat.setRepresentativeItem(string material, IItemStack stack);
 
 // make it craftable or not
-mat.setCraftable(string material, boolean craftable);
+mat.setCraftable(boolean craftable);
 // make it castable or not
-mat.setCastable(string material, boolean castable);
+mat.setCastable(boolean castable);
 
 // set the material fluid
 mat.setFluid(String material, ILiquidStack stack);
